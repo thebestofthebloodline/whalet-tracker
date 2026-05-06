@@ -14,8 +14,8 @@ export default function LiveFeed() {
   const [buys, setBuys] = useState<WhaleBuy[]>([]);
   const [loading, setLoading] = useState(true);
   const [filters, setFilters] = useState<FilterState>({
-    minBuyUsd: 1_000,
-    minMarketCap: 1_000_000,
+    minBuyUsd: 500,
+    minMarketCap: 100_000,
     timeRange: "24h",
   });
 

@@ -16,13 +16,17 @@ const TIME_OPTIONS = [
 ];
 
 const BUY_OPTIONS = [
+  { label: "$500+", value: 500 },
   { label: "$1K+", value: 1_000 },
   { label: "$5K+", value: 5_000 },
   { label: "$10K+", value: 10_000 },
+  { label: "$25K+", value: 25_000 },
   { label: "$50K+", value: 50_000 },
 ];
 
 const MCAP_OPTIONS = [
+  { label: "$100K+", value: 100_000 },
+  { label: "$500K+", value: 500_000 },
   { label: "$1M+", value: 1_000_000 },
   { label: "$5M+", value: 5_000_000 },
   { label: "$10M+", value: 10_000_000 },

@@ -10,7 +10,7 @@ export default function Home() {
           Live Whale Feed
         </h2>
         <p className="text-sm text-gray-500 mt-1">
-          Real-time $1K+ buys on Solana tokens above $1M market cap
+          Real-time whale buys on Solana tokens tracked across all market caps
         </p>
       </div>
       <LiveFeed />
