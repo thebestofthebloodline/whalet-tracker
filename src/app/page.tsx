@@ -1,14 +1,19 @@
+import LiveFeed from "@/components/LiveFeed";
+
+export const dynamic = "force-dynamic";
+
 export default function Home() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-bg">
-      <div className="text-center animate-fade-in">
-        <h1 className="text-4xl font-bold text-white mb-2">
-          Whalet Tracker
-        </h1>
-        <p className="text-gray-400">
-          Real-time whale wallet tracker for Solana
+    <div>
+      <div className="mb-8">
+        <h2 className="text-2xl font-bold text-white">
+          Live Whale Feed
+        </h2>
+        <p className="text-sm text-gray-500 mt-1">
+          Real-time $1K+ buys on Solana tokens above $1M market cap
         </p>
       </div>
+      <LiveFeed />
     </div>
   );
 }
